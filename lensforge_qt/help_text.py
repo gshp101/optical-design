@@ -456,7 +456,7 @@ HELP = {
         "Open one of the example lenses shipped with LensForge.",
         "The Examples menu lists every lens file in the examples folder, grouped by subfolder: the "
         "lenses written by the example scripts (Cooke triplet, scripted singlet, grating demo, spot size "
-        "merit, hyperspectral imager), the non-sequential scenes (Non-Sequential: achromat ghosts, Cassegrain, ball lens, dispersing prism, retroreflecting prism, LED reflector, light pipe, periscope; they open with the Non-Sequential Component Editor), the approximate Arducam LK004 lens kit models, and the prescriptions "
+        "merit, hyperspectral imager), the non-sequential scenes (Non-Sequential: achromat ghosts, Cassegrain, ball lens, dispersing prism, retroreflecting prism, LED reflector, light pipe, periscope; they open with the Non-Sequential Component Editor), the approximate Arducam LK004 lens kit models, M12 Lenses from Patents (S-mount class vehicle camera lenses entered from published patent examples: Fujinon US 7,903,349 and US 8,040,618, Sunny Automotive US 11,442,251), and the prescriptions "
         "from Warren Smith's <i>Modern Lens Design</i> by chapter (Modern Lens Design (Smith) &gt; Chapter 7 "
         "- Eyepieces and Magnifiers &gt; Figure 7.1 ...). Pick a lens to open it; hovering an entry shows "
         "its file. Browse Examples... opens the Open dialog in the examples folder instead, to search or "
@@ -774,7 +774,7 @@ analysis that is already open brings its window to the front.</li>
 <li><b>Tools</b>: optimisation, tolerancing, merit function and the Python shell. The <b>Merit Function
 Editor</b> pages below the Overview explain merit functions in detail, with a worked example.</li>
 <li><b>Examples</b>: every example lens shipped with the program, by folder (script output,
-Arducam lens kit, Smith's <i>Modern Lens Design</i> by chapter); each opens as an untitled copy.</li>
+Arducam lens kit, M12 lenses from patents, Smith's <i>Modern Lens Design</i> by chapter); each opens as an untitled copy.</li>
 <li><b>View</b>: the toolbar (View &gt; Customize Toolbar puts any command on it).</li>
 </ul>
 <p>Wherever several wavelengths share a plot they are coloured by rank: red for the longest, through
