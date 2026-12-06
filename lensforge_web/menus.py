@@ -209,7 +209,7 @@ WEB_HELP: Dict[str, Tuple[str, str]] = {
         "Open one of the example lenses that come with LensForge.",
         "The Examples menu lists every lens file of the examples folder, grouped by subfolder: the lenses "
         "written by the example scripts (Cooke triplet, scripted singlet, grating demo, spot size merit, "
-        "hyperspectral imager), the non-sequential scenes (Non-Sequential: achromat ghosts, Cassegrain, ball lens, dispersing prism, retroreflecting prism, LED reflector, light pipe, periscope; they open with the Non-Sequential Component Editor), the approximate Arducam LK004 lens kit models, and the prescriptions from "
+        "hyperspectral imager), the non-sequential scenes (Non-Sequential: achromat ghosts, Cassegrain, ball lens, dispersing prism, retroreflecting prism, LED reflector, light pipe, periscope; they open with the Non-Sequential Component Editor), the approximate Arducam LK004 lens kit models, M12 Lenses from Patents (S-mount class vehicle camera lenses entered from published patent examples: Fujinon US 7,903,349 and US 8,040,618, Sunny Automotive US 11,442,251), and the prescriptions from "
         "Warren Smith's <i>Modern Lens Design</i> by chapter (Modern Lens Design (Smith) &gt; Chapter 7 - "
         "Eyepieces and Magnifiers &gt; Figure 7.1 ...). The examples are part of this web site, so they load "
         "without a server or an internet search. Pick a lens to open it; hovering an entry shows its file. "

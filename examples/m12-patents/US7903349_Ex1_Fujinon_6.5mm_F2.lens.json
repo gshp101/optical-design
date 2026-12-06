@@ -1,0 +1,197 @@
+{
+  "format": "lensforge-1",
+  "name": "Fujinon in-vehicle camera lens 6.5 mm F/2 (US 7,903,349 B2, Example 1)",
+  "units": "mm",
+  "aperture": {
+    "type": "IMAGE_FNUM",
+    "value": 2.0
+  },
+  "fields": {
+    "type": "ANGLE",
+    "values": [
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "weight": 1.0,
+        "vdx": 0.0,
+        "vdy": 0.0,
+        "vcx": 0.0,
+        "vcy": 0.0,
+        "van": 0.0
+      },
+      {
+        "x": 0.0,
+        "y": 10.675,
+        "weight": 1.0,
+        "vdx": 0.0,
+        "vdy": 0.0,
+        "vcx": 0.0,
+        "vcy": 0.0,
+        "van": 0.0
+      },
+      {
+        "x": 0.0,
+        "y": 14.945,
+        "weight": 1.0,
+        "vdx": 0.0,
+        "vdy": 0.0,
+        "vcx": 0.0,
+        "vcy": 0.0,
+        "van": 0.0
+      },
+      {
+        "x": 0.0,
+        "y": 18.1475,
+        "weight": 1.0,
+        "vdx": 0.0,
+        "vdy": 0.0,
+        "vcx": 0.0,
+        "vcy": 0.0,
+        "van": 0.0
+      },
+      {
+        "x": 0.0,
+        "y": 21.35,
+        "weight": 1.0,
+        "vdx": 0.0,
+        "vdy": 0.0,
+        "vcx": 0.0,
+        "vcy": 0.0,
+        "van": 0.0
+      }
+    ]
+  },
+  "wavelengths": {
+    "values": [
+      {
+        "value": 0.4861327,
+        "weight": 1.0
+      },
+      {
+        "value": 0.5875618,
+        "weight": 1.0
+      },
+      {
+        "value": 0.6562725,
+        "weight": 1.0
+      }
+    ],
+    "primary": 1
+  },
+  "ray_aiming": "paraxial",
+  "notes": "Source: US 7,903,349 B2 (Fujinon Corporation), Example 1 (Table 1). Public patent prescription, entered as printed; not vendor data.\nUse: in-vehicle forward-monitoring camera (lane, sign and obstacle detection).\nPatent: f = 6.53, Fno = 2.0, full FOV = 42.7 deg.\nThis file: EFL = 6.539 mm, BFL = 7.435, track = 21.440, chief ray at 21.35 deg lands at 2.402 mm (distortion -6.0% vs f tan w).\nWavelengths F, d, C. Glasses: S1 nd 1.51823 vd 58.9 -> OHARA:S-NSL3 (1.51823/58.90); S3 nd 1.83481 vd 42.7 -> OHARA:S-LAH55VS (1.83481/42.74); S5 nd 1.83481 vd 42.7 -> OHARA:S-LAH55VS (1.83481/42.74); S8 nd 1.92286 vd 18.9 -> OHARA:S-NPH2 (1.92286/18.90); S10 nd 1.83481 vd 42.7 -> OHARA:S-LAH55VS (1.83481/42.74).",
+  "surfaces": [
+    {
+      "type": "STANDARD",
+      "curvature": 0.0,
+      "conic": 0.0,
+      "thickness": "inf",
+      "material": null,
+      "comment": "OBJECT"
+    },
+    {
+      "type": "STANDARD",
+      "curvature": -0.09940357852882703,
+      "conic": 0.0,
+      "thickness": 1.0,
+      "material": "OHARA:S-NSL3",
+      "semi_diameter": 3.5090913455628767,
+      "comment": "L1"
+    },
+    {
+      "type": "STANDARD",
+      "curvature": 0.18796992481203006,
+      "conic": 0.0,
+      "thickness": 2.96,
+      "material": null,
+      "semi_diameter": 3.229790816987463
+    },
+    {
+      "type": "STANDARD",
+      "curvature": -0.011003521126760564,
+      "conic": 0.0,
+      "thickness": 1.71,
+      "material": "OHARA:S-LAH55VS",
+      "semi_diameter": 3.695629818511886,
+      "comment": "L2"
+    },
+    {
+      "type": "STANDARD",
+      "curvature": -0.09842519685039369,
+      "conic": 0.0,
+      "thickness": 0.2,
+      "material": null,
+      "semi_diameter": 3.8577828482200243
+    },
+    {
+      "type": "STANDARD",
+      "curvature": 0.12189176011701608,
+      "conic": 0.0,
+      "thickness": 3.09,
+      "material": "OHARA:S-LAH55VS",
+      "semi_diameter": 3.7437413772957573,
+      "comment": "L3"
+    },
+    {
+      "type": "STANDARD",
+      "curvature": -0.03263707571801566,
+      "conic": 0.0,
+      "thickness": 0.1,
+      "material": null,
+      "semi_diameter": 3.18722983769089
+    },
+    {
+      "type": "STANDARD",
+      "curvature": 0.0,
+      "conic": 0.0,
+      "thickness": 1.1,
+      "material": null,
+      "semi_diameter": 3.017227062494836,
+      "stop": true,
+      "comment": "STOP"
+    },
+    {
+      "type": "STANDARD",
+      "curvature": -0.0449842555105713,
+      "conic": 0.0,
+      "thickness": 0.79,
+      "material": "OHARA:S-NPH2",
+      "semi_diameter": 2.3800170997524908,
+      "comment": "L4"
+    },
+    {
+      "type": "STANDARD",
+      "curvature": 0.17995321216483712,
+      "conic": 0.0,
+      "thickness": 0.47,
+      "material": null,
+      "semi_diameter": 2.3938418872778824
+    },
+    {
+      "type": "STANDARD",
+      "curvature": 0.10310341272296113,
+      "conic": 0.0,
+      "thickness": 2.59,
+      "material": "OHARA:S-LAH55VS",
+      "semi_diameter": 2.576591584144608,
+      "comment": "L5"
+    },
+    {
+      "type": "STANDARD",
+      "curvature": -0.12417732522041473,
+      "conic": 0.0,
+      "thickness": 7.43,
+      "material": null,
+      "semi_diameter": 2.8469695903050236
+    },
+    {
+      "type": "STANDARD",
+      "curvature": 0.0,
+      "conic": 0.0,
+      "thickness": 0.0,
+      "material": null,
+      "semi_diameter": 2.593397627443104,
+      "comment": "IMAGE"
+    }
+  ]
+}

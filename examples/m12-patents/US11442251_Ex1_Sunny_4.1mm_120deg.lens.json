@@ -1,0 +1,288 @@
+{
+  "format": "lensforge-1",
+  "name": "Sunny Automotive ADAS wide-angle lens 4.1 mm 120 deg (US 11,442,251 B2, Example 1)",
+  "units": "mm",
+  "aperture": {
+    "type": "IMAGE_FNUM",
+    "value": 2.0
+  },
+  "fields": {
+    "type": "ANGLE",
+    "values": [
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "weight": 1.0,
+        "vdx": 0.0,
+        "vdy": 0.0,
+        "vcx": 0.0,
+        "vcy": 0.0,
+        "van": 0.0
+      },
+      {
+        "x": 0.0,
+        "y": 30.0,
+        "weight": 1.0,
+        "vdx": 0.0,
+        "vdy": 0.0,
+        "vcx": 0.0,
+        "vcy": 0.0,
+        "van": 0.0
+      },
+      {
+        "x": 0.0,
+        "y": 42.0,
+        "weight": 1.0,
+        "vdx": 0.0,
+        "vdy": 0.0,
+        "vcx": 0.0,
+        "vcy": 0.0,
+        "van": 0.0
+      },
+      {
+        "x": 0.0,
+        "y": 51.0,
+        "weight": 1.0,
+        "vdx": 0.0,
+        "vdy": 0.0,
+        "vcx": 0.0,
+        "vcy": 0.0,
+        "van": 0.0
+      },
+      {
+        "x": 0.0,
+        "y": 60.0,
+        "weight": 1.0,
+        "vdx": 0.0,
+        "vdy": 0.0,
+        "vcx": 0.0,
+        "vcy": 0.0,
+        "van": 0.0
+      }
+    ]
+  },
+  "wavelengths": {
+    "values": [
+      {
+        "value": 0.4861327,
+        "weight": 1.0
+      },
+      {
+        "value": 0.5875618,
+        "weight": 1.0
+      },
+      {
+        "value": 0.6562725,
+        "weight": 1.0
+      }
+    ],
+    "primary": 1
+  },
+  "ray_aiming": "real",
+  "notes": "Source: US 11,442,251 B2 (Ningbo Sunny Automotive Optech Co., Ltd.), Example 1 (Tables 1, 2 and 3). Public patent prescription, entered as printed; not vendor data.\nUse: vehicle forward-looking camera for driver assistance (high central resolution).\nPatent: f = 4.125, no F-number given, full FOV = 120.0 deg, TTL = 26.9933, image height H = 6.852.\nThis file: EFL = 4.125 mm, BFL = 1.027, track = 26.993, chief ray at 60.0 deg lands at 3.426 mm (distortion -52.0% vs f tan w).\nWavelengths F, d, C. Glasses: S1 nd 1.586 vd 61.124 -> model glass; S3 nd 1.586 vd 61.124 -> model glass; S6 nd 1.497 vd 81.595 -> model glass; S8 nd 1.923 vd 18.895 -> model glass; S9 nd 1.497 vd 81.595 -> model glass; S11 nd 1.586 vd 61.124 -> model glass; S13 nd 1.517 vd 64.212 -> model glass; S15 nd 1.517 vd 64.212 -> model glass.\nAperture: the patent gives no F-number; F/2.0 is an assumption.",
+  "surfaces": [
+    {
+      "type": "STANDARD",
+      "curvature": 0.0,
+      "conic": 0.0,
+      "thickness": "inf",
+      "material": null,
+      "comment": "OBJECT"
+    },
+    {
+      "type": "EVENASPH",
+      "curvature": -0.057925010281689324,
+      "conic": -85.9805,
+      "coefficients": [
+        0.0,
+        -0.0040807,
+        0.00067759,
+        -5.6625e-05,
+        2.6617e-06,
+        -5.2994e-08
+      ],
+      "thickness": 0.6503,
+      "material": "1.586,61.124",
+      "semi_diameter": 3.8984015979272186,
+      "comment": "L1 (model glass)"
+    },
+    {
+      "type": "EVENASPH",
+      "curvature": 0.2399232245681382,
+      "conic": -3.728,
+      "coefficients": [
+        0.0,
+        0.0031409,
+        -0.00035707,
+        0.00021055,
+        -3.2594e-05,
+        2.1287e-06
+      ],
+      "thickness": 2.232,
+      "material": null,
+      "semi_diameter": 2.7446594566251328
+    },
+    {
+      "type": "EVENASPH",
+      "curvature": -0.151646118617594,
+      "conic": -1.7463,
+      "coefficients": [
+        0.0,
+        -0.0040791,
+        -4.8664e-05,
+        -3.2665e-05,
+        5.1597e-06,
+        -3.7506e-07
+      ],
+      "thickness": 5.0517,
+      "material": "1.586,61.124",
+      "semi_diameter": 2.383395135725537,
+      "comment": "L2 (model glass)"
+    },
+    {
+      "type": "EVENASPH",
+      "curvature": -0.18910741301059,
+      "conic": 0.3097,
+      "coefficients": [
+        0.0,
+        0.00022628,
+        2.227e-05,
+        -1.0671e-06,
+        1.6254e-07,
+        -3.2337e-09
+      ],
+      "thickness": -0.9755,
+      "material": null,
+      "semi_diameter": 2.656363071191797
+    },
+    {
+      "type": "STANDARD",
+      "curvature": 0.0,
+      "conic": 0.0,
+      "thickness": 1.0568,
+      "material": null,
+      "semi_diameter": 2.523213773567821,
+      "stop": true,
+      "comment": "STOP"
+    },
+    {
+      "type": "STANDARD",
+      "curvature": 0.07829749917787625,
+      "conic": 0.0,
+      "thickness": 4.7076,
+      "material": "1.497,81.595",
+      "semi_diameter": 3.085473955146694,
+      "comment": "L3 (model glass)"
+    },
+    {
+      "type": "STANDARD",
+      "curvature": -0.07829749917787625,
+      "conic": 0.0,
+      "thickness": 2.6978,
+      "material": null,
+      "semi_diameter": 3.7141642800703143
+    },
+    {
+      "type": "STANDARD",
+      "curvature": 0.10364949885467303,
+      "conic": 0.0,
+      "thickness": 1.1976,
+      "material": "1.923,18.895",
+      "semi_diameter": 4.096000876316626,
+      "comment": "L4 (model glass)"
+    },
+    {
+      "type": "STANDARD",
+      "curvature": 0.20044900577293134,
+      "conic": 0.0,
+      "thickness": 4.4824,
+      "material": "1.497,81.595",
+      "semi_diameter": 3.774737254534038,
+      "comment": "L5 (model glass)"
+    },
+    {
+      "type": "STANDARD",
+      "curvature": -0.1069667440392782,
+      "conic": 0.0,
+      "thickness": 0.6159,
+      "material": null,
+      "semi_diameter": 3.9367664682306005
+    },
+    {
+      "type": "EVENASPH",
+      "curvature": 0.03583343187527099,
+      "conic": 32.1153,
+      "coefficients": [
+        0.0,
+        -0.001439,
+        -7.9356e-05,
+        2.0611e-06,
+        -2.4114e-07,
+        1.8972e-09
+      ],
+      "thickness": 2.8046,
+      "material": "1.586,61.124",
+      "semi_diameter": 3.7905876483302916,
+      "comment": "L6 (model glass)"
+    },
+    {
+      "type": "EVENASPH",
+      "curvature": 0.0376287845150026,
+      "conic": 44.9449,
+      "coefficients": [
+        0.0,
+        -0.0022446,
+        -0.0002628,
+        9.8622e-06,
+        1.3794e-07,
+        -1.1812e-08
+      ],
+      "thickness": 0.2439,
+      "material": null,
+      "semi_diameter": 4.0515330341670115
+    },
+    {
+      "type": "STANDARD",
+      "curvature": 0.0,
+      "conic": 0.0,
+      "thickness": 0.55,
+      "material": "1.517,64.212",
+      "semi_diameter": 4.087880111943894,
+      "comment": "filter (model glass)"
+    },
+    {
+      "type": "STANDARD",
+      "curvature": 0.0,
+      "conic": 0.0,
+      "thickness": 0.2439,
+      "material": null,
+      "semi_diameter": 4.107389117789029
+    },
+    {
+      "type": "STANDARD",
+      "curvature": 0.0,
+      "conic": 0.0,
+      "thickness": 0.4,
+      "material": "1.517,64.212",
+      "semi_diameter": 4.1205018545300565,
+      "comment": "cover glass (model glass)"
+    },
+    {
+      "type": "STANDARD",
+      "curvature": 0.0,
+      "conic": 0.0,
+      "thickness": 1.0344,
+      "material": null,
+      "semi_diameter": 4.134690222417427
+    },
+    {
+      "type": "STANDARD",
+      "curvature": 0.0,
+      "conic": 0.0,
+      "thickness": 0.0,
+      "material": null,
+      "semi_diameter": 4.1903024195675656,
+      "comment": "IMAGE"
+    }
+  ]
+}
